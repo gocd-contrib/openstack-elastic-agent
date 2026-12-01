@@ -61,8 +61,8 @@ tasks.withType(JavaCompile).configureEach {
 
 ext {
     deps = [
-        gocdPluginApi: 'cd.go.plugin:go-plugin-api:26.1.0',
-        mockito      : 'org.mockito:mockito-core:5.24.0',
+        gocdPluginApi: 'cd.go.plugin:go-plugin-api:26.2.0',
+        mockito      : 'org.mockito:mockito-core:5.25.0',
         openstack4j  : 'com.github.openstack4j.core:openstack4j-core:3.12',
         cache2k      : 'org.cache2k:cache2k-api:2.6.1.Final',
     ]
@@ -80,12 +80,12 @@ dependencies {
     implementation "com.github.openstack4j.core.connectors:openstack4j-httpclient:${project.versions.openstack4j}"
 
     // Control transitives
-    implementation platform('com.fasterxml.jackson:jackson-bom:2.22.4')
+    implementation platform('com.fasterxml.jackson:jackson-bom:2.23.0')
     constraints {
         implementation 'org.apache.httpcomponents:httpclient:4.5.14'
     }
 
-    implementation 'com.google.guava:guava:33.7.2-jre'
+    implementation 'com.google.guava:guava:33.8.0-jre'
     components {
         // workaround for Guava metadata declaring dependencies that are not needed at runtime
         // see https://github.com/google/guava/pull/6606
@@ -100,7 +100,7 @@ dependencies {
         })
     }
 
-    implementation 'org.apache.commons:commons-lang3:3.21.0'
+    implementation 'org.apache.commons:commons-lang3:3.22.0'
     implementation project.deps.cache2k
     runtimeOnly "org.cache2k:cache2k-core:${project.versions.cache2k}"
 
