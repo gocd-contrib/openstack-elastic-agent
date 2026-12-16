@@ -80,7 +80,7 @@ dependencies {
     implementation "com.github.openstack4j.core.connectors:openstack4j-httpclient:${project.versions.openstack4j}"
 
     // Control transitives
-    implementation platform('com.fasterxml.jackson:jackson-bom:2.23.0')
+    implementation platform('com.fasterxml.jackson:jackson-bom:2.23.1')
     constraints {
         implementation 'org.apache.httpcomponents:httpclient:4.5.14'
     }
